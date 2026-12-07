@@ -15,7 +15,7 @@ Aplicación web para que el cuerpo técnico **planifique los partidos de un torn
 - **Duración configurable en tres niveles:** torneo → fase (grupos / eliminatorias) → partido. Si cambias la duración de un partido que ya tiene plan, el plan se reajusta y la app te avisa.
 - **Grupos y equipos:** varios grupos, y marcas cuál es tu equipo.
 - **Calendario de tres formas:**
-  - **Pegar el texto** del organizador, con vista previa antes de importar. Formato admitido:
+  - **Pegar el texto** del organizador o **subir un archivo `.txt`/`.csv`**, con vista previa antes de importar. También admite fechas tipo «Jueves 2 de abril», campos con nombre propio entre paréntesis y resultados en la misma línea (`Real Oviedo 3-0 CD Romanón`). Formato admitido:
     ```
     Grupo A
     Sábado 12/12/2026
